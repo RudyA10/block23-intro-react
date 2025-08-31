@@ -1,0 +1,49 @@
+* {
+  background-color: black;
+  font-style: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+header {
+  color: white;
+  display: flex;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  color: white;
+}
+
+li:hover {
+  cursor: pointer;
+}
+
+section.list h1 {
+  font-size: xx-large;
+  font-weight: lighter;
+}
+
+.list ul {
+  display: grid;
+  padding: 3px;
+  width: 95%;
+}
+
+.list li {
+  display: grid;
+  font-size: xx-large;
+  padding: 20px;
+  padding-top: 2px;
+}
+
+.list li:not(:last-child) {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  margin-left: 10px;
+}
+
+.desc {
+  font-weight: normal;
+}
